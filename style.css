@@ -24,7 +24,3 @@ button {
   border-radius: 30px;
   cursor: pointer;
 }
-
-button:hover {
-  background-color: #2e7d32;
-}
